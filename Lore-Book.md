@@ -19,6 +19,8 @@ Strange tales from a Chinese Studio Pu Songling
 
 Pagan Britain by Hutton
 
+https://japanobjects.com/features/japanese-lanterns
+
 
 Air
 * Relevant concepts:
