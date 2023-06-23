@@ -42,7 +42,7 @@ https://japanobjects.com/features/japanese-lanterns
 * History
     * Focus on oral history
 
-Earth
+### Earth
 * Relevant concepts:
     * Solid
     * Determination
@@ -62,7 +62,7 @@ Earth
 * History
     * Focus on artifact history
 
-Fire
+### Fire
 * Relevant concepts:
     * Plasma
     * Action
@@ -84,7 +84,7 @@ Fire
 * History
     * Focus on written history
 
-Metal? Wood? 
+### Metal? Wood? 
 * Relevant concepts:
     * [Exotic states of matter](https://en.wikipedia.org/wiki/List_of_states_of_matter#Modern_states)
     * Invention
@@ -104,7 +104,7 @@ Metal? Wood?
     * Focus on history of place, history that has gaps in it
     * There used to be a sixth faction, which teamed up with this one to try and take advantage of the worlds colliding. However, the people in charge of the sixth faction tried to do something damaging to the spirit world for their own gain, so the fifth faction pulled back their support for the project and absorbed the populace of the sixth house that did not want to go along with it
 
-Water
+### Water
 * Relevant concepts:
     * Liquid
     * Compassion
