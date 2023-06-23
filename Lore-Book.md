@@ -123,8 +123,12 @@ Spirit references:
 * History
     * Focus on oral history
 
-6th House
+### 6th Faction (Void, Space)
 * Relevant concepts
+    * Silence
+    * Openness
+    * Guilt vs Ambition
+    * Repair
     * Diaspora
     * Populace opinion vs Governance opinion
 * People
