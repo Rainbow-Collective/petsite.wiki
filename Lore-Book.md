@@ -15,9 +15,9 @@ Pets have their own agency. A player may request the assistance of their pet(s) 
 
 
 Spirit references:
-Strange tales from a Chinese Studio Pu Songling
-Pagan Britain by Hutton
-https://japanobjects.com/features/japanese-lanterns
+- Strange tales from a Chinese Studio Pu Songling
+- Pagan Britain by Hutton
+- https://japanobjects.com/features/japanese-lanterns
 
 ## Factions
 ### Air
