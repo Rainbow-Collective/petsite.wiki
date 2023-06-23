@@ -38,22 +38,18 @@ The user feeds any hungry young pets they wish to (older pets will also feed hun
 
 Feature planning area:
 
-Player garden (idle game item generator) 
+Player garden (Base management) 
+- decorative items that change garden behavior 
+    - gives items periodically based on passage of time and generates different types of items based on how the garden is arranged 
+    - (more game, more fishing, more cultivation) 
+- pets recruitment
 
-
-decorative items that change garden behavior 
-
-gives items periodically based on passage of time and generates different types of items based on how the garden is arranged (more game, more fishing, more cultivation) 
-
-
-Stretch Features (only make into stories if the above are all complete)
-
-pets trading
 random items for pet trading
 friends' list
 pet stats
 stat items
 regions
+
 procedurally generated traversal play
 
 roguelike area for traversing between regions (overworld)
