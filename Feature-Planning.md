@@ -3,6 +3,7 @@
 
 The central theses of the game:
 
+- What does it mean to be human or spirit if you are both?
 - What does it mean to be a citizen in a world that is out of harmony?
 - What is harmonious? Should we strive for it?
 - What is agency? How does agency relate to our relationships with others? How does differing levels of agency impact our relationships with others?
