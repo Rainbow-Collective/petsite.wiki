@@ -34,3 +34,6 @@ https://www.kirenz.com/post/2021-12-22-how-to-use-postgresql-in-visual-studio-co
 
 React Chart tool:
 https://nivo.rocks/
+
+Game Design:
+Utility AI overview: https://youtu.be/9gf2MT-IOsg 
